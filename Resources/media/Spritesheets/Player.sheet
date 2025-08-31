@@ -1,0 +1,11 @@
+Texture PlayerSprite
+Size 256 233
+Scale 0.6 0.6
+|Type|Name|StartFrame|EndFrame|Row|FrameTime|FrameActionStart|FrameActionEnd|
+AnimationType Directional
+Animation Idle 0 7 4 0.1 -1 -1
+Animation Walk 0 7 2 0.1 -1 -1
+Animation Jump 0 7 2 0.2 -1 -1
+Animation Attack 0 12 8 0.05 7 8
+Animation Hurt 0 3 0 0.08 -1 -1
+Animation Death 0 8 6 0.15 -1 -1
